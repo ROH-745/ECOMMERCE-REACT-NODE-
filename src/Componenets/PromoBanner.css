@@ -1,0 +1,6 @@
+
+.promo-img {
+  height: 300px; /* taller to fit more image vertically */
+  object-fit: cover;
+  object-position: top; /* focus on the top part */
+}
